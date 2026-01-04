@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>图书馆管理系统</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .menu {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 30px;
+        }
+        .menu a {
+            display: block;
+            padding: 15px;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .menu a:hover {
+            background-color: #45a049;
+        }
+        .info {
+            background-color: #e8f4fc;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>📚 图书馆管理系统</h1>
+
+    <div class="info">
+        <p>欢迎使用图书馆管理系统！</p>
+        <p>这是一个基于 Flask 的图书管理系统，支持用户注册、登录、图书管理、借阅等功能。</p>
+    </div>
+
+    <div class="menu">
+        <a href="/auth/login">用户登录</a>
+        <a href="/auth/register">用户注册</a>
+        <a href="/books">图书列表</a>
+        <a href="/borrow/records">我的借阅记录</a>
+    </div>
+
+    <div style="text-align: center; margin-top: 50px; color: #666;">
+        <p>使用 Python + Flask + MySQL 构建</p>
+    </div>
+</body>
+</html>
